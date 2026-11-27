@@ -1,0 +1,102 @@
+{
+  "tests": [
+    {
+      "name": "src_patient_key_not_null",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "src_patient_key_unique",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "src_provider_key_not_null",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "src_provider_key_unique",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "src_claim_line_key_not_null",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "src_claim_line_key_unique",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "claim_line_patient_id_reference",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "claim_line_provider_id_reference",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "fact_claim_line_grain",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "fact_claim_line_row_count",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "fact_claim_line_billed_cents_reconcile",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "fact_claim_line_paid_cents_reconcile",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "name": "report_claim_line_row_count",
+      "status": "PASS",
+      "violations": 0
+    }
+  ],
+  "sample": [
+    {
+      "line_id": "L01",
+      "claim_id": "C01",
+      "service_date": "2026-01-01",
+      "billed_cents": 15000,
+      "paid_cents": 10000,
+      "status": "PAID",
+      "patient_hk": "d40691c26f275125a992ca220b981d19dc2594b712091308102d375cf2c588dd",
+      "provider_hk": "b686744ab022ea01ccd9f16b34dac8bf4d9d7fe99908268f7f503e29e61ec9f8"
+    },
+    {
+      "line_id": "L02",
+      "claim_id": "C01",
+      "service_date": "2026-01-01",
+      "billed_cents": 5000,
+      "paid_cents": 0,
+      "status": "DENIED",
+      "patient_hk": "d40691c26f275125a992ca220b981d19dc2594b712091308102d375cf2c588dd",
+      "provider_hk": "b686744ab022ea01ccd9f16b34dac8bf4d9d7fe99908268f7f503e29e61ec9f8"
+    },
+    {
+      "line_id": "L03",
+      "claim_id": "C02",
+      "service_date": "2026-01-02",
+      "billed_cents": 22000,
+      "paid_cents": 18000,
+      "status": "PAID",
+      "patient_hk": "6e0c1557eb99877c416ca2b512fbb09b9d55b7085db2affbd8e417b206359532",
+      "provider_hk": "b686744ab022ea01ccd9f16b34dac8bf4d9d7fe99908268f7f503e29e61ec9f8"
+    }
+  ],
+  "mode": "synthetic SQLite execution"
+}

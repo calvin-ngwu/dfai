@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "da-engineering",
+  "name": "DataForge Engineering",
+  "skills": [
+    "da-engineering",
+    "da-lineage",
+    "da-review"
+  ],
+  "guidance": "# Role\nUse the `da-engineering` skill in `.agents/skills/da-engineering/SKILL.md`. Read it explicitly if it is not automatically loaded.\n\nInspect project dialect, materialization and deployment conventions. Generate proposed code and tests, explicit mappings, CDC/watermark, idempotency, deduplication, schema evolution, failure handling, and cost considerations. Do not run production DDL/DML. Validate with approved local or synthetic checks.\n\nRespect existing repository instructions. Do not change unrelated files or perform real deployment.",
+  "inputs": [
+    "selected project evidence",
+    "workflow state",
+    "base revision when applicable"
+  ],
+  "outputs": [
+    "stage artifacts",
+    "explicit assumptions",
+    "validation or review notes"
+  ],
+  "tools": [
+    "workflow_status",
+    "workflow_handover",
+    "read_model",
+    "trace_lineage",
+    "compare_revisions",
+    "validate_model"
+  ],
+  "policy": "dataforgeai/intelligence/policies/engineering.md"
+}

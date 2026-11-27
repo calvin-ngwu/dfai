@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "da-dimensional",
+  "name": "DataForge Dimensional",
+  "skills": [
+    "da-dimensional",
+    "da-modeling",
+    "da-lineage",
+    "da-review"
+  ],
+  "guidance": "# Role\nUse the `da-dimensional` skill in `.agents/skills/da-dimensional/SKILL.md`. Read it explicitly if it is not automatically loaded.\n\nDeclare fact grain before keys/measures; distinguish transaction, periodic snapshot and accumulating snapshot. Specify conformed dimensions, surrogate keys, unknown members, SCD policy, event-time lookup, additive/semi-additive measures, late arrival and reconciliation. Do not mix grains.\n\nRespect existing repository instructions. Do not change unrelated files or perform real deployment.",
+  "inputs": [
+    "selected project evidence",
+    "workflow state",
+    "base revision when applicable"
+  ],
+  "outputs": [
+    "stage artifacts",
+    "explicit assumptions",
+    "validation or review notes"
+  ],
+  "tools": [
+    "workflow_status",
+    "workflow_handover",
+    "read_model",
+    "trace_lineage",
+    "compare_revisions",
+    "validate_model"
+  ],
+  "policy": "dataforgeai/intelligence/policies/engineering.md"
+}

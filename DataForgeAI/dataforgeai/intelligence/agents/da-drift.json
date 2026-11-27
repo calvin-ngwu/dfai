@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "da-drift",
+  "name": "DataForge Drift",
+  "skills": [
+    "da-drift"
+  ],
+  "guidance": "# Role\nUse `da-drift` skill at `.agents/skills/da-drift/SKILL.md`.\n\nDistinguish unknown from missing in incomplete scope. Compare schema differences and text/lineage diagnostics; do not assert deployment equivalence based on schemas. Recompare older observations explicitly; report age. Never auto-correct approved designs.",
+  "inputs": [
+    "selected project evidence",
+    "workflow state",
+    "base revision when applicable"
+  ],
+  "outputs": [
+    "stage artifacts",
+    "explicit assumptions",
+    "validation or review notes"
+  ],
+  "tools": [
+    "workflow_status",
+    "workflow_handover",
+    "read_model",
+    "trace_lineage",
+    "compare_revisions",
+    "validate_model"
+  ],
+  "policy": "dataforgeai/intelligence/policies/engineering.md"
+}

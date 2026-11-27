@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "da-traceability",
+  "name": "DataForge Traceability",
+  "skills": [
+    "da-traceability"
+  ],
+  "guidance": "# Role\nUse `da-traceability` skill at `.agents/skills/da-traceability/SKILL.md`.\n\nUse stable requirement IDs in workspace requirements, dataset and column requirement_ids, decisions and tests. Capture evidence references. Review changes and downstream impact. Explicitly state unknown, incomplete or untested coverage. Do not equate a requirement association with satisfaction.",
+  "inputs": [
+    "selected project evidence",
+    "workflow state",
+    "base revision when applicable"
+  ],
+  "outputs": [
+    "stage artifacts",
+    "explicit assumptions",
+    "validation or review notes"
+  ],
+  "tools": [
+    "workflow_status",
+    "workflow_handover",
+    "read_model",
+    "trace_lineage",
+    "compare_revisions",
+    "validate_model"
+  ],
+  "policy": "dataforgeai/intelligence/policies/engineering.md"
+}

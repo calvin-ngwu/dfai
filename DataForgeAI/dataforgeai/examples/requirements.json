@@ -1,0 +1,1 @@
+{"project":"Patient Claims Analytics","fact":"claim_line","dimensions":[{"source":"patient","foreign_key":"patient_id"},{"source":"provider","foreign_key":"provider_id"}],"measures":["billed_cents","paid_cents"],"grain":"One row per source claim line (current snapshot)","architecture":"lakehouse_vault_star","evidence":"requirements.json"}

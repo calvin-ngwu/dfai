@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "id": "RUN-PATIENT-CLAIMS-001",
+  "workflow": "greenfield",
+  "manifest_hash": "fdeef3f7734457045bd77188ce832df8d61989743b2d7123b23cb39bc1f6c81c",
+  "mode": "bootstrap",
+  "requirement": "Design the fictional patient claims analytics architecture from repository evidence",
+  "workspace": null,
+  "base": null,
+  "head": null,
+  "sequence": 8,
+  "completed": [
+    {
+      "stage": "discovery",
+      "notes": "Repository evidence inventoried; source grain, dimensions, measures and unresolved semantics recorded",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/discovery.md": "4e15f5faeb68c8a55db9d4ebbec55993f95c0d3205665b24d316716750552927"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:42:03.421487+00:00",
+      "result": {}
+    },
+    {
+      "stage": "architecture",
+      "notes": "Lakehouse, Vault and dimensional hybrid tradeoffs documented",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/architecture.md": "7a601b4970dd1d2512c7f0d82e7fdabffd31bdb3eda430c916c2ca56e14359db"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:42:48.981231+00:00",
+      "result": {}
+    },
+    {
+      "stage": "modeling",
+      "notes": "Candidate generated with stable IDs, grain, keys and relationships",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/modeling.md": "de896e109ce461f1781134fbfdf7c3aff4d697617525e5b689833ad2dab1a962"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:42:54.230023+00:00",
+      "result": {}
+    },
+    {
+      "stage": "engineering",
+      "notes": "Proposed SQL generated in the isolated run directory only",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/engineering.md": "a3b242efead635c0a3e80c7833ccd0fdb8d8fb4fc8dc35f1e7c9397aa039702d",
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/proposed/claims.sql": "56e9cc1b0597f4119fb8a06ea185592890385ba51de4e5fbceea0d2f08209c1b"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:42:54.326324+00:00",
+      "result": {}
+    },
+    {
+      "stage": "lineage",
+      "notes": "Table and column lineage recorded and structurally checked",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/lineage.md": "d981ed7ca4bbf74a01efdf13f598c8b25888a314aba5916ea582bf0905247888"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:42:54.419367+00:00",
+      "result": {}
+    },
+    {
+      "stage": "review",
+      "notes": "Independent review completed; structural pass and unresolved semantic blockers documented",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/review.md": "83cac1c2a92f4fe1a4aaf8314c31fb71f4efe4855621e44b006d0715aa3019b7",
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/validation.json": "88d32dc1893f50e2fc61046a419f355cc7dc5b382cfcb95bfde041a3097489c0"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:42:54.513421+00:00",
+      "result": {}
+    },
+    {
+      "stage": "validate",
+      "notes": "Run structural candidate validation",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/review.md": "83cac1c2a92f4fe1a4aaf8314c31fb71f4efe4855621e44b006d0715aa3019b7",
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/validation.json": "88d32dc1893f50e2fc61046a419f355cc7dc5b382cfcb95bfde041a3097489c0"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:43:01.812518+00:00",
+      "result": {
+        "validation": {
+          "status": "PASS",
+          "warnings": [],
+          "topological_order": [
+            "src_claim_line",
+            "src_patient",
+            "src_provider",
+            "bronze_claim_line",
+            "bronze_patient",
+            "bronze_provider",
+            "silver_claim_line",
+            "silver_patient",
+            "silver_provider",
+            "hub_claim_line",
+            "link_claim_line",
+            "hub_patient",
+            "hub_provider",
+            "sat_claim_line",
+            "sat_patient",
+            "sat_provider",
+            "bv_claim_line",
+            "dim_patient",
+            "dim_provider",
+            "fact_claim_line",
+            "report_claim_line"
+          ],
+          "datasets": 21,
+          "table_edges": 27,
+          "column_edges": 219,
+          "scope": "Structural metadata checks only; SQL semantics and evidence claims not verified."
+        },
+        "fingerprint": {
+          "model_hash": "4266af2ebeda48f6c87a465e229dd72293966397f902759f453b0140bf9cee4a",
+          "referenced_files": {
+            "dataforgeai/examples/business_need.md": "6cda2385df7a7aae4ea3bb515be14e8ba9389a048b183671d58e2ef72b725b20",
+            "dataforgeai/examples/requirements.json": "70e432c628375ab642a930cd9799617abaf75ae0c58ed813c84c355b79063dec",
+            "dataforgeai/examples/source_dictionary.json": "b93d105fbba28fa9a763c8c8d8743150e21216be439987dd2b2a518f7a10dac7",
+            "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/architecture.md": "7a601b4970dd1d2512c7f0d82e7fdabffd31bdb3eda430c916c2ca56e14359db",
+            "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/discovery.md": "4e15f5faeb68c8a55db9d4ebbec55993f95c0d3205665b24d316716750552927",
+            "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/proposed/claims.sql": "56e9cc1b0597f4119fb8a06ea185592890385ba51de4e5fbceea0d2f08209c1b"
+          }
+        }
+      }
+    },
+    {
+      "stage": "publish",
+      "notes": "Local Studio build completed; no production deployment or approval",
+      "artifacts": {
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/review.md": "83cac1c2a92f4fe1a4aaf8314c31fb71f4efe4855621e44b006d0715aa3019b7",
+        "dataforgeai/intelligence/runs/RUN-PATIENT-CLAIMS-001/validation.json": "88d32dc1893f50e2fc61046a419f355cc7dc5b382cfcb95bfde041a3097489c0"
+      },
+      "provider": "copilot",
+      "at": "2026-11-27T17:43:16.206337+00:00",
+      "result": {
+        "status": "PASS",
+        "warnings": [],
+        "topological_order": [
+          "src_claim_line",
+          "src_patient",
+          "src_provider",
+          "bronze_claim_line",
+          "bronze_patient",
+          "bronze_provider",
+          "silver_claim_line",
+          "silver_patient",
+          "silver_provider",
+          "hub_claim_line",
+          "link_claim_line",
+          "hub_patient",
+          "hub_provider",
+          "sat_claim_line",
+          "sat_patient",
+          "sat_provider",
+          "bv_claim_line",
+          "dim_patient",
+          "dim_provider",
+          "fact_claim_line",
+          "report_claim_line"
+        ],
+        "datasets": 21,
+        "table_edges": 27,
+        "column_edges": 219,
+        "scope": "Structural metadata checks only; SQL semantics and evidence claims not verified."
+      }
+    }
+  ],
+  "blocked": null,
+  "events": [
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:42:03.421701+00:00",
+      "stage": "discovery",
+      "provider": "copilot"
+    },
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:42:48.981477+00:00",
+      "stage": "architecture",
+      "provider": "copilot"
+    },
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:42:54.230240+00:00",
+      "stage": "modeling",
+      "provider": "copilot"
+    },
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:42:54.326595+00:00",
+      "stage": "engineering",
+      "provider": "copilot"
+    },
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:42:54.419575+00:00",
+      "stage": "lineage",
+      "provider": "copilot"
+    },
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:42:54.513803+00:00",
+      "stage": "review",
+      "provider": "copilot"
+    },
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:43:01.812895+00:00",
+      "stage": "validate",
+      "provider": "copilot"
+    },
+    {
+      "kind": "advance",
+      "at": "2026-11-27T17:43:16.206584+00:00",
+      "stage": "publish",
+      "provider": "copilot"
+    }
+  ],
+  "created_at": "2026-11-27T17:41:51.694092+00:00"
+}

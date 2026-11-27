@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "da-lineage",
+  "name": "DataForge Lineage",
+  "skills": [
+    "da-lineage",
+    "da-runtime",
+    "da-federation"
+  ],
+  "guidance": "# Role\nUse the `da-lineage` skill in `.agents/skills/da-lineage/SKILL.md`. Read it explicitly if it is not automatically loaded.\n\nDerive upstream-to-downstream edges from actual transformations, including value inputs and control dependencies for joins/filters/windows/grouping. Expand stars only from documented schemas. Include same-layer edges. Flag opaque UDFs, dynamic SQL, unresolved aliases and missing mappings; do not assert completeness. Run validate and trace.\n\nRespect existing repository instructions. Do not change unrelated files or perform real deployment.",
+  "inputs": [
+    "selected project evidence",
+    "workflow state",
+    "base revision when applicable"
+  ],
+  "outputs": [
+    "stage artifacts",
+    "explicit assumptions",
+    "validation or review notes"
+  ],
+  "tools": [
+    "workflow_status",
+    "workflow_handover",
+    "read_model",
+    "trace_lineage",
+    "compare_revisions",
+    "validate_model"
+  ],
+  "policy": "dataforgeai/intelligence/policies/engineering.md"
+}

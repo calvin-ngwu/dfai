@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "incremental",
+  "mode": "workspace",
+  "stages": [
+    {
+      "id": "discovery",
+      "role": "da-discovery",
+      "gate": "manual"
+    },
+    {
+      "id": "architecture",
+      "role": "da-architecture",
+      "gate": "manual"
+    },
+    {
+      "id": "modeling",
+      "role": "da-modeling",
+      "gate": "manual"
+    },
+    {
+      "id": "engineering",
+      "role": "da-engineering",
+      "gate": "manual"
+    },
+    {
+      "id": "lineage",
+      "role": "da-lineage",
+      "gate": "manual"
+    },
+    {
+      "id": "review",
+      "role": "da-review",
+      "gate": "manual"
+    },
+    {
+      "id": "validate",
+      "role": "da-review",
+      "gate": "validate"
+    },
+    {
+      "id": "save",
+      "role": "da-registry",
+      "gate": "save"
+    },
+    {
+      "id": "publish",
+      "role": "da-publish",
+      "gate": "publish"
+    }
+  ]
+}

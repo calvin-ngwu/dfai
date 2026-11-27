@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "da-delivery",
+  "name": "DataForge Delivery",
+  "skills": [
+    "da-delivery",
+    "da-discovery",
+    "da-change",
+    "da-review",
+    "da-publish"
+  ],
+  "guidance": "# Role\nUse the `da-delivery` skill in `.agents/skills/da-delivery/SKILL.md`. Read it explicitly if it is not automatically loaded.\n\nFollow WORKFLOW.md and CONTRACT.md. Inventory evidence, choose architecture with tradeoffs, coordinate specialists, produce canonical design, validate and publish locally. Do not require a database. Ask only blocking questions; record unresolved assumptions. Never deploy to production.\n\nRespect existing repository instructions. Do not change unrelated files or perform real deployment.",
+  "inputs": [
+    "selected project evidence",
+    "workflow state",
+    "base revision when applicable"
+  ],
+  "outputs": [
+    "stage artifacts",
+    "explicit assumptions",
+    "validation or review notes"
+  ],
+  "tools": [
+    "workflow_status",
+    "workflow_handover",
+    "read_model",
+    "trace_lineage",
+    "compare_revisions",
+    "validate_model"
+  ],
+  "policy": "dataforgeai/intelligence/policies/engineering.md"
+}
