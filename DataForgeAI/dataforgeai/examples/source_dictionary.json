@@ -1,7 +1,0 @@
-{
-  "sources": [
-    {"name":"patient","key":"patient_id","columns":{"patient_id":"TEXT","birth_year":"INTEGER","region":"TEXT"},"evidence":"source_dictionary.json"},
-    {"name":"provider","key":"provider_id","columns":{"provider_id":"TEXT","specialty":"TEXT"},"evidence":"source_dictionary.json"},
-    {"name":"claim_line","key":"line_id","columns":{"line_id":"TEXT","claim_id":"TEXT","patient_id":"TEXT","provider_id":"TEXT","service_date":"TEXT","billed_cents":"INTEGER","paid_cents":"INTEGER","status":"TEXT"},"evidence":"source_dictionary.json"}
-  ]
-}
