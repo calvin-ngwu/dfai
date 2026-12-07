@@ -1,0 +1,9 @@
+/speckit-implement Build the entire project P0–P8 autonomously.
+
+Follow AGENTS.md, MODEL-ROUTING.md and the existing task plan. Use assigned native specialist agents and models.
+
+Implement, test, review, commit and continue until all eligible tasks are completed. Resolve routine issues autonomously and skip blocked tasks until their dependencies are available.
+
+Use offline design references only. Never regenerate specifications, weaken tests or launch nested Copilot sessions.
+
+Begin now.
